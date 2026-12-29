@@ -3,10 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "ParaRobo Bhubaneswar regional website and full-stack CMS foundation",
-  "workspaces": [
-    "client",
-    "server"
-  ],
+  "workspaces": ["client", "server"],
   "scripts": {
     "dev": "concurrently -n WEB,API -c green,cyan \"npm run dev --workspace client\" \"npm run dev --workspace server\"",
     "build": "npm run build --workspace client",
