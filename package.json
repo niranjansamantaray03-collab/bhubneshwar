@@ -1,0 +1,21 @@
+{
+  "name": "pararobo-bhubaneswar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ParaRobo Bhubaneswar regional website and full-stack CMS foundation",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n WEB,API -c green,cyan \"npm run dev --workspace client\" \"npm run dev --workspace server\"",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "db:generate": "npm run db:generate --workspace server",
+    "db:migrate": "npm run db:migrate --workspace server",
+    "sitemap": "node docs/generate-sitemap.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
