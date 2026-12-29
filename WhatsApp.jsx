@@ -1,0 +1,2 @@
+import React from 'react';import {MessageCircle} from 'lucide-react';
+export default function WhatsApp(){const number=import.meta.env.VITE_WHATSAPP_NUMBER||'';if(!number)return null;return <a className="whatsapp-float" href={`https://wa.me/${number}?text=${encodeURIComponent('Hello ParaRobo, I would like to discuss a project.')}`} target="_blank" rel="noreferrer" aria-label="Chat with ParaRobo on WhatsApp"><MessageCircle size={23}/></a>}
